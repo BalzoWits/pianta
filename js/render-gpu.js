@@ -4,7 +4,7 @@
 import * as THREE from 'three';
 import { WebGPURenderer } from 'three/webgpu';
 import { WebGPUPathTracer, OIDNDenoiser } from 'pathtracer-webgpu';
-import { buildRenderScene } from './lighting.js?v=mwz2r4zd';
+import { buildRenderScene } from './lighting.js?v=mxszcv6g';
 
 const M = 0.01;
 

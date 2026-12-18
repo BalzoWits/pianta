@@ -2,9 +2,9 @@
 // riempimento automatica nella stanza in cui si trova la camera. Cosi' tutti i motori danno la stessa immagine.
 import * as THREE from 'three';
 import { RectAreaLightUniformsLib } from 'three/addons/lights/RectAreaLightUniformsLib.js';
-import * as G from './geom.js?v=mwz2r4zd';
-import { buildHouse } from './house3d.js?v=mwz2r4zd';
-import { GLASS } from './materials.js?v=mwz2r4zd';
+import * as G from './geom.js?v=mxszcv6g';
+import { buildHouse } from './house3d.js?v=mxszcv6g';
+import { GLASS } from './materials.js?v=mxszcv6g';
 
 const M = 0.01;
 let rectLibReady = false;

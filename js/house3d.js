@@ -1,9 +1,9 @@
 // Costruisce la casa in 3D dal documento: pareti (con i fori di porte e finestre), pavimenti, soffitti,
 // serramenti e mobili. Pianta in cm (x, y) -> three.js in metri (x, z), y verso l'alto.
 import * as THREE from 'three';
-import * as G from './geom.js?v=mwz2r4zd';
-import { solid, floorMaterial, GLASS, CHROME } from './materials.js?v=mwz2r4zd';
-import { buildItem } from './furniture.js?v=mwz2r4zd';
+import * as G from './geom.js?v=mxszcv6g';
+import { solid, floorMaterial, GLASS, CHROME } from './materials.js?v=mxszcv6g';
+import { buildItem } from './furniture.js?v=mxszcv6g';
 
 const M = 0.01;
 

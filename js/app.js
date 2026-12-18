@@ -1,18 +1,18 @@
 // Pianta: collega editor 2D, vista 3D, render, pannelli, progetti e salvataggio.
-import * as G from './geom.js?v=mwz2r4zd';
-import { Plan2D, OPENING_TYPES, fmtCm, fmtM2, isTyping } from './plan2d.js?v=mwz2r4zd';
-import { View3D } from './view3d.js?v=mwz2r4zd';
-import { buildHouse } from './house3d.js?v=mwz2r4zd';
-import { CATALOG, CATEGORIES, newItem, isLamp } from './furniture.js?v=mwz2r4zd';
-import { LIGHT_PRESETS, resolveLight, fmtTime } from './lighting.js?v=mwz2r4zd';
-import { itemThumb } from './thumbs.js?v=mwz2r4zd';
-import { FLOORS, WALL_COLORS, ITEM_COLORS, floorThumb, setCustomFloors, onTextureLoaded, isCustomFloor, LAYOUTS, FINISHES, finishCss } from './materials.js?v=mwz2r4zd';
-import { PhotoTool, fileToDataURL, warpPerspective, ocrScale, darkMap, loadImage } from './photo.js?v=mwz2r4zd';
-import { skewAngle, rotateImage, detectWalls } from './detect.js?v=mwz2r4zd';
-import * as MD from './models.js?v=mwz2r4zd';
-import * as store from './store.js?v=mwz2r4zd';
-import { Sync } from './cloud.js?v=mwz2r4zd';
-import { sampleDoc, addOpeningAt } from './sample.js?v=mwz2r4zd';
+import * as G from './geom.js?v=mxszcv6g';
+import { Plan2D, OPENING_TYPES, fmtCm, fmtM2, isTyping } from './plan2d.js?v=mxszcv6g';
+import { View3D } from './view3d.js?v=mxszcv6g';
+import { buildHouse } from './house3d.js?v=mxszcv6g';
+import { CATALOG, CATEGORIES, newItem, isLamp } from './furniture.js?v=mxszcv6g';
+import { LIGHT_PRESETS, resolveLight, fmtTime } from './lighting.js?v=mxszcv6g';
+import { itemThumb } from './thumbs.js?v=mxszcv6g';
+import { FLOORS, WALL_COLORS, ITEM_COLORS, floorThumb, setCustomFloors, onTextureLoaded, isCustomFloor, LAYOUTS, FINISHES, finishCss } from './materials.js?v=mxszcv6g';
+import { PhotoTool, fileToDataURL, warpPerspective, ocrScale, darkMap, loadImage } from './photo.js?v=mxszcv6g';
+import { skewAngle, rotateImage, detectWalls } from './detect.js?v=mxszcv6g';
+import * as MD from './models.js?v=mxszcv6g';
+import * as store from './store.js?v=mxszcv6g';
+import { Sync } from './cloud.js?v=mxszcv6g';
+import { sampleDoc, addOpeningAt } from './sample.js?v=mxszcv6g';
 
 const $ = s => document.querySelector(s);
 const QP = new URLSearchParams(location.search);
